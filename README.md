@@ -2,7 +2,7 @@
 
 A simple Python script that greets the world.
 
-## Instalation
+## Installation
 
 No dependencies needed — just Python 3.
 
@@ -12,8 +12,8 @@ No dependencies needed — just Python 3.
 python hello.py
 ```
 
-This wil print a greeting to the terminal.
+This will print a greeting to the terminal.
 
-## Contribuiting
+## Contributing
 
-Feel free to open isues or pull requests!
+Feel free to open issues or pull requests!
